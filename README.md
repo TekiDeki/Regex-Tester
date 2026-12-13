@@ -13,7 +13,7 @@ Source: https://github.com/TekiDeki/Regex-Tester
 - Flags: none, global, ignore case, multiline
 - Copy all matches with one click
 - Dark / light theme toggle
-- Works offline — everything runs in your browser
+- Works offline - everything runs in your browser
 - No upload, no server, no tracking
 
 ## Usage
